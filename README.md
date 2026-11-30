@@ -137,6 +137,15 @@ SAQ/
 |     |--- 20261126_id1_Chetumal     # Carpeta de almacenamiento de datos
 |     |      |--- data.csv           # ------> Datos de la estación metereologica
 |     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261127_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261128_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261129_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
 |--- src/                           # Contiene el codigo fuente del núcleo del pipeline
 |     |--- meteo_data_pipeline/
 |          |--- __init.py
