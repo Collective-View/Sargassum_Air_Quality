@@ -146,6 +146,60 @@ SAQ/
 |     |--- 20261129_id1_Chetumal     # Carpeta de almacenamiento de datos
 |     |      |--- data.csv           # ------> Datos de la estación metereologica
 |     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261130_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261201_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261202_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261203_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261204_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261205_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261206_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261207_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261208_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261209_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261210_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261211_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261212_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261213_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261214_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261214_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261215_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
+|     |--- 20261216_id1_Chetumal     # Carpeta de almacenamiento de datos
+|     |      |--- data.csv           # ------> Datos de la estación metereologica
+|     |      |--- metadata.txt       # ------> Metadatos
 |--- src/                           # Contiene el codigo fuente del núcleo del pipeline
 |     |--- meteo_data_pipeline/
 |          |--- __init.py
